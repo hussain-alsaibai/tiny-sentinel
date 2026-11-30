@@ -38,7 +38,8 @@ All return `Result` objects so the **Sentinel** can never crash your caller.
 ## Install
 
 ```bash
-pip install tiny-sentinel
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-sentinel.git
 ```
 
 Or just copy `tiny_sentinel.py` into your project — it has no dependencies.
